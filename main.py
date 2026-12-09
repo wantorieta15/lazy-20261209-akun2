@@ -1,7 +1,8 @@
-"""The Funniest Lazy One-Liner - make.fun entry (Account 2, revised).
+"""The Funniest Lazy One-Liner - make.fun entry (Account 2, finisher rewrite).
 
-Writes one joke line about being lazy (<= 200 characters) to
-/output/entry.txt. Stdlib only, no network, deterministic.
+One joke line about laziness, at most 200 characters, written to
+/output/entry.txt. Stdlib only, no network, deterministic: the same line
+on every run.
 """
 
 import os
